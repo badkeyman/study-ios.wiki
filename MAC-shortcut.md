@@ -33,7 +33,7 @@ fn, control, option(alt), command, shift 단축키 이미지 아래 링크에서
 # XCODE 시뮬레이터 단축키
 
 ##### 화면 크기 변경
-- Ctrol + 1 2 3
+- Ctrol + 1 2 3 <br>
 3이 제일 적당함  
 
 ##### 홈버튼
