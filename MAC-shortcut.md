@@ -1,0 +1,1 @@
+https://support.apple.com/ko-kr/HT201236
