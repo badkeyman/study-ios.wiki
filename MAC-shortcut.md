@@ -14,7 +14,7 @@ fn, control, option(alt), command, shift 단축키 이미지 아래 링크에서
 - Commnad + 방향키 
 - Command + O
 
-##### scroll
+##### 스크롤
 - Fn–Up Arrow	Page Up: Scroll up one page. 
 - Fn–Down Arrow	Page Down: Scroll down one page.
 - Fn–Left Arrow	Home: Scroll to the beginning of a document.
