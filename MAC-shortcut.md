@@ -1,1 +1,43 @@
-https://support.apple.com/ko-kr/HT201236
+# Mac
+fn, control, option(alt), command, shift 단축키 이미지 아래 링크에서 crop 하여 한번에 보기 편하게 넣을 것
+- https://support.apple.com/ko-kr/HT201236
+- https://support.apple.com/en-us/HT201236
+
+# Finder
+화면 상단 바에서 finder 메뉴가 보이면 이것은 foreground로 finder 가 실행중임을 의미한다.<br>
+이 상태에서 command + n 을 하면 새로운 finder를 오픈할 수 있다.
+
+##### 상위 디렉토리 들어가기 
+- Commnad + 방향키
+
+##### 하위 디렉토리 들어가기
+- Commnad + 방향키 
+- Command + O
+
+##### scroll
+- Fn–Up Arrow	Page Up: Scroll up one page. 
+- Fn–Down Arrow	Page Down: Scroll down one page.
+- Fn–Left Arrow	Home: Scroll to the beginning of a document.
+- Fn–Right Arrow	End: Scroll to the end of a document.
+
+##### 뒤로가기 / 앞으로가기
+- Command + [
+- Command + ]
+
+##### 홈디렉토리 가기 
+- Commnad + Shift + H
+
+##### 도큐먼트 가기 
+- Commnad + Shift + D
+
+# XCODE 시뮬레이터 단축키
+
+##### 화면 크기 변경
+- Ctrol + 1 2 3
+3이 제일 적당함  
+
+##### 홈버튼
+- Command + Shift + H
+
+##### 키보드
+- Command + K
