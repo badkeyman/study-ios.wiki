@@ -37,7 +37,7 @@ Fn–Right Arrow  |  End: Scroll to the end of a document
 
 ## XCODE 시뮬레이터 단축키
 **화면 크기 변경**
-- Ctrol + 1 2 3  
+- command + 1 2 3 4 5
 3이 제일 적당함  
 
 **홈버튼**
