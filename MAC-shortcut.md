@@ -1,7 +1,5 @@
 ## Mac
 ![74-keyboard-keys](http://www.macforbeginners.com/media/images/74-keyboard-keys.jpg)
-
-fn, control, option(alt), command, shift 단축키 이미지 아래 링크에서 crop 하여 한번에 보기 편하게 넣을 것
 - https://support.apple.com/ko-kr/HT201236
 - https://support.apple.com/en-us/HT201236
 
