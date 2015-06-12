@@ -5,3 +5,9 @@
 
 # developer.apple.com/swift
 - https://developer.apple.com/swift/
+
+# Download Xcode
+- https://developer.apple.com/xcode/downloads/
+
+# The Swift Standard Library
+- https://developer.apple.com/library/prerelease/ios//documentation/General/Reference/SwiftStandardLibraryReference/index.html
