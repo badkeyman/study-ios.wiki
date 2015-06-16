@@ -3,6 +3,16 @@
 - https://support.apple.com/ko-kr/HT201236
 - https://support.apple.com/en-us/HT201236
 
+## Common
+**응용 프로그램간 전환**
+- Command + Tab
+
+**동일 프로그램간 전환**
+- Command + ~(`)
+
+**잠자기**
+- Command + option + F12 오른쪽에 위치한 버튼(?)
+
 ## Finder
 화면 상단 바에서 finder 메뉴가 보이면 이것은 foreground로 finder 가 실행 중임을 의미한다.<br>
 이 상태에서 command + n 을 하면 새로운 finder를 오픈 할 수 있다.
